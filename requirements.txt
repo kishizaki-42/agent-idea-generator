@@ -1,0 +1,11 @@
+# AI Agent Idea Generator Dependencies
+
+# Core
+claude-agent-sdk>=0.1.0
+python-dotenv>=1.0.0
+
+# UI
+streamlit>=1.50.0
+
+# Note: Install with: pip install -r requirements.txt
+# Or with uv: uv pip install -r requirements.txt
